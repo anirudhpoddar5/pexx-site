@@ -94,6 +94,32 @@
   }
 ]
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.poddarexp.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Journal",
+      "item": "https://www.poddarexp.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Hand Block Printed Fabric Quality: Beyond the Print",
+      "item": "https://www.poddarexp.com/blog/printed-cotton-fabric-quality/"
+    }
+  ]
+}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
@@ -608,6 +634,8 @@
       letter-spacing: 0.06em; text-decoration: none; cursor: pointer;
       transition: border-color var(--transition), color var(--transition); }
     .share-btn:hover { border-color: var(--accent-secondary); color: var(--accent-secondary); }
+  /* tap-target-44 */
+    @media (max-width: 768px) { footer address a { display: inline-block; min-height: 44px; line-height: 44px; padding: 0 8px; } }
   </style>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
@@ -620,6 +648,21 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<script>
+  // Saves where the visitor first came from, once, so the contact form can report it later.
+  // Only saved when the address has a campaign tag (utm_*), so a plain first visit never blocks a later tagged one.
+  (function () {
+    try {
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var q = new URLSearchParams(location.search), a = { landing_page: location.href, referrer: document.referrer || '' }, tagged = false;
+      keys.forEach(function (k) { a[k] = q.get(k) || ''; if (a[k]) tagged = true; });
+      if (!tagged) return;
+      var old = JSON.parse(localStorage.getItem('pexx_attr') || 'null');
+      if (old && keys.some(function (k) { return old[k]; })) return;
+      localStorage.setItem('pexx_attr', JSON.stringify(a));
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -707,6 +750,8 @@
 <p>For a wholesale or export buyer, that difference eventually becomes part of the collection carrying your own name. A finished physical sample lets you assess the fabric's substance, drape and feel alongside the print. Ask to see enough of the design to judge the repeat, as well as a close view of its smallest details.</p>
 <p>Authenticity and quality are related questions, but they are different assessments. Our guide to <a href="/blog/how-to-identify-genuine-hand-block-printed-fabric/">identifying genuine hand block printed fabric</a> looks at how it is made. Here, the concern is how well the fabric, colour, carving and finishing work together. We also explain how we <a href="/blog/craftsmanship-at-scale/">carry that care through a production order</a>.</p>
 <p>We make our fabrics with that moment of unfolding in mind. Our <a href="/interiors.html">Interiors collection</a> offers an introduction. A physical sample lets you get to know the work more closely.</p>
+
+<p>How a sample and a first order go is set out on <a href="/first-order/">how a first order works</a>, and who we work with is on the <a href="/wholesale/">wholesale page</a>.</p>
 <p><a href="/contact.html">Discuss your fabric requirements with PEXX</a>. Tell us about the piece you have in mind, its intended use and the print you are drawn to. We can discuss the fabric and sampling for your collection.</p>
 
 </div>
@@ -745,7 +790,7 @@
   </main>
 
   <footer>
-    <address style="font-style: normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.</address>
+    <address style="font-style: normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br><a href="/privacy/">Privacy</a></address>
   </footer>
 
     <script>

@@ -10,6 +10,10 @@
   <meta property="og:image" content="https://www.poddarexp.com/carry-hero-collage.jpeg" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.poddarexp.com/carry.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Block Printed Bags &amp; Pouches, Wholesale | PEXX" />
+  <meta name="twitter:description" content="Quilted totes, duffles, makeup pouches and toiletry sets, hand block printed and stitched in our own units in Jaipur. For gift and lifestyle shops." />
+  <meta name="twitter:image" content="https://www.poddarexp.com/carry-hero-collage.jpeg" />
   <link rel="canonical" href="https://www.poddarexp.com/carry.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -112,6 +116,8 @@
     @media (max-width: 500px) {
       .product-grid { grid-template-columns: 1fr; }
     }
+  /* tap-target-44 */
+    @media (max-width: 768px) { footer address a { display: inline-block; min-height: 44px; line-height: 44px; padding: 0 8px; } }
   </style>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
@@ -161,6 +167,21 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<script>
+  // Saves where the visitor first came from, once, so the contact form can report it later.
+  // Only saved when the address has a campaign tag (utm_*), so a plain first visit never blocks a later tagged one.
+  (function () {
+    try {
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var q = new URLSearchParams(location.search), a = { landing_page: location.href, referrer: document.referrer || '' }, tagged = false;
+      keys.forEach(function (k) { a[k] = q.get(k) || ''; if (a[k]) tagged = true; });
+      if (!tagged) return;
+      var old = JSON.parse(localStorage.getItem('pexx_attr') || 'null');
+      if (old && keys.some(function (k) { return old[k]; })) return;
+      localStorage.setItem('pexx_attr', JSON.stringify(a));
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
 
@@ -193,7 +214,7 @@
     <img src="carry-hero-collage.jpeg" alt="Hand block printed carry collection with totes, duffle bags, pouches, and quilted accessories" fetchpriority="high">
     <div class="page-hero-overlay">
       <h1>Block printed bags and pouches</h1>
-      <p>Quilted cotton accessories designed for movement, gifting, and a more considered everyday.</p>
+      <p>Quilted cotton bags and pouches for gift and lifestyle shops and brands, hand block printed and stitched in our own units in Jaipur.</p>
     </div>
   </section>
 
@@ -201,10 +222,10 @@
     <div class="container">
       <div class="intro-grid">
         <div>
-          <h2 id="intro-heading">Utility, Softened by Craft</h2>
+          <h2 id="intro-heading">Bags and pouches, from the maker</h2>
           <div class="section-accent" aria-hidden="true"></div>
-          <p class="editorial">The Carry range brings hand block printing into quilted cotton bags and accessories that feel soft in the hand yet considered in form. The collection moves between floral totes, graphic duffles, compact pouches, and softly finished crossbody styles with a polished, giftable character.</p>
-          <p class="editorial" style="margin-top:1rem;">Each piece balances utility with textile detail, making the range especially suited to boutique retail, wellness travel, private gifting, and buyers looking for natural alternatives to synthetic accessories.</p>
+          <p class="editorial">The Carry range is totes, duffles, makeup pouches, toiletry bag sets, sling bags and structured bags in quilted cotton. We print, stitch and finish them in our own units in Jaipur, so you deal with the maker and can ask for photographs of any stage while your order is made.</p>
+          <p class="editorial" style="margin-top:1rem;">Tell us your shop or brand and what you have in mind. We suggest prints from our range, or carve new blocks for your idea. We print a sample, you approve it, and we match the full order to it. See <a href="/first-order/">how a first order works</a> and <a href="/custom-prints/">how your own print is made</a>.</p>
         </div>
         <img class="intro-img" src="carry-intro-collage.jpeg" alt="Editorial collage of hand block printed tote bags, duffle bags, and pouches in use and styled settings" loading="lazy">
       </div>
@@ -220,7 +241,7 @@
         <div class="product-card">
           <img src="carry-tote-bag.jpeg" alt="Structured quilted hand block printed tote bag with floral straps and front zip pocket" loading="lazy">
           <h3>Tote Bags</h3>
-          <p>Structured quilted totes with generous volume, neat zip detailing, and refined floral borders that make everyday carry feel elevated.</p>
+          <p>Structured quilted totes with generous volume, neat zip detailing and floral borders.</p>
           <span class="product-tag">Structured everyday carry</span>
         </div>
 
@@ -270,7 +291,7 @@
       <div class="usecase-grid">
         <div class="usecase">
           <h3>Boutique Retail</h3>
-          <p>Gift and lifestyle stores looking for colourful quilted accessories with strong visual identity and natural material appeal.</p>
+          <p>Gift and lifestyle stores looking for colourful quilted accessories with a clear print identity.</p>
         </div>
         <div class="usecase">
           <h3>Travel &amp; Wellness</h3>
@@ -278,7 +299,7 @@
         </div>
         <div class="usecase">
           <h3>Gifting Programs</h3>
-          <p>Curated accessory combinations for festive gifting, branded collections, and elevated merchandise with textile character.</p>
+          <p>Accessory sets for festive gifting and branded collections, in prints we carve for your idea.</p>
         </div>
       </div>
     </div>
@@ -287,17 +308,17 @@
   <section class="cta-section" aria-labelledby="cta-heading">
     <div class="cta-inner">
       <div>
-        <h2 id="cta-heading">Discuss the Carry Collection</h2>
-        <p>For quilted cotton bags, elevated gifting formats, or accessories developed around print and softness.</p>
+        <h2 id="cta-heading">Tell us what you're planning</h2>
+        <p>Tell us what you make and which products you have in mind, and we reply with prices on the products you name.</p>
       </div>
-      <a class="btn" href="mailto:info@poddarexp.com?subject=Carry%20Enquiry&body=Products%20of%20interest:%0AApprox.%20order%20quantity:%0ATarget%20market:%0A">Make an enquiry</a>
+      <a class="btn" href="/contact.html">Tell us what you're planning</a>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <address style="font-style:normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.</address>
+  <address style="font-style:normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br><a href="/privacy/">Privacy</a></address>
 </footer>
 
 <script>

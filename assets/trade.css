@@ -546,3 +546,5 @@
 .hp{position:absolute;left:-9999px}
 @media(max-width:900px){.page-top{padding:3rem 1.5rem 1rem}.band .container{padding:2.5rem 1.5rem}.range-grid{grid-template-columns:1fr 1fr}.form-two{grid-template-columns:1fr}}
 @media(max-width:500px){.range-grid{grid-template-columns:1fr}}
+/* tap-target-44 */
+@media(max-width:768px){footer address a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}

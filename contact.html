@@ -10,6 +10,10 @@
   <meta property="og:image" content="https://www.poddarexp.com/hero-pexx.jpeg" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.poddarexp.com/contact.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact Poddar Exports, Jaipur | Trade &amp; Workshop Enquiries" />
+  <meta name="twitter:description" content="Contact PEXX by Poddar Exports in Jaipur for wholesale cotton textiles, private label development, export orders and hand block printing workshop enquiries." />
+  <meta name="twitter:image" content="https://www.poddarexp.com/hero-pexx.jpeg" />
   <link rel="canonical" href="https://www.poddarexp.com/contact.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -155,6 +159,13 @@
       .location-grid { grid-template-columns: 1fr; gap: 2rem; }
       footer { padding: 2rem 1.5rem; }
     }
+    .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    .form-group.consent label { text-transform: none; letter-spacing: 0; font-size: 0.85rem; display: flex; gap: 0.6rem; align-items: flex-start; }
+    .form-group.consent input { width: auto; margin-top: 0.25rem; appearance: auto; -webkit-appearance: checkbox; }
+    .form-error { display: none; background: #FBF0EE; border: 1px solid #E6C3BC; padding: 1rem 1.25rem; margin-top: 1rem; font-size: 0.9rem; color: #7A2E22; }
+    .btn-submit[disabled] { opacity: 0.6; cursor: wait; }
+  /* tap-target-44 */
+    @media (max-width: 768px) { footer address a { display: inline-block; min-height: 44px; line-height: 44px; padding: 0 8px; } }
   </style>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
@@ -167,6 +178,21 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<script>
+  // Saves where the visitor first came from, once, so the contact form can report it later.
+  // Only saved when the address has a campaign tag (utm_*), so a plain first visit never blocks a later tagged one.
+  (function () {
+    try {
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var q = new URLSearchParams(location.search), a = { landing_page: location.href, referrer: document.referrer || '' }, tagged = false;
+      keys.forEach(function (k) { a[k] = q.get(k) || ''; if (a[k]) tagged = true; });
+      if (!tagged) return;
+      var old = JSON.parse(localStorage.getItem('pexx_attr') || 'null');
+      if (old && keys.some(function (k) { return old[k]; })) return;
+      localStorage.setItem('pexx_attr', JSON.stringify(a));
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
 
@@ -209,22 +235,30 @@
           <h2 id="contact-form-heading">Begin the Conversation</h2>
           <div class="section-accent" aria-hidden="true"></div>
 
-          <p id="contact-email-help" class="editorial" style="margin-bottom:1.5rem;">This form opens your email app. Review and send the message there to complete your enquiry. If you do not use an email app, email <a href="mailto:info@poddarexp.com">info@poddarexp.com</a> directly.</p>
-          <form id="contact-form" action="mailto:info@poddarexp.com" method="POST" enctype="text/plain" aria-label="Contact form" aria-describedby="contact-email-help">
+          <p id="contact-email-help" class="editorial" style="margin-bottom:1.5rem;">Tell us what you are planning and we will reply by email. Prefer your own email app? Write to <a href="mailto:info@poddarexp.com">info@poddarexp.com</a> directly.</p>
+
+          <!-- action= must match the deployed Worker name (pexx-enquiry); it makes the form still work with JavaScript off: the Worker answers a plain submit with a redirect back to ?sent=1 -->
+          <form id="contact-form" action="https://pexx-enquiry.anirudhpoddar.workers.dev/" method="POST" aria-label="Contact form" aria-describedby="contact-email-help">
             <div class="form-row">
               <div class="form-group">
                 <label for="name">Your name <span aria-hidden="true">*</span></label>
-                <input type="text" id="name" name="name" autocomplete="name" required placeholder="Full name">
+                <input type="text" id="name" name="name" autocomplete="name" required maxlength="120" placeholder="Full name">
               </div>
               <div class="form-group">
                 <label for="email">Email address <span aria-hidden="true">*</span></label>
-                <input type="email" id="email" name="email" autocomplete="email" required placeholder="you@example.com">
+                <input type="email" id="email" name="email" autocomplete="email" required maxlength="200" placeholder="you@example.com">
               </div>
             </div>
 
-            <div class="form-group">
-              <label for="company">Company / Organisation</label>
-              <input type="text" id="company" name="company" autocomplete="organization" placeholder="Optional">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="company">Company / Organisation</label>
+                <input type="text" id="company" name="company" autocomplete="organization" maxlength="160" placeholder="Optional">
+              </div>
+              <div class="form-group">
+                <label for="country">Country <span aria-hidden="true">*</span></label>
+                <input type="text" id="country" name="country" autocomplete="country-name" required maxlength="80" placeholder="Where your shop or business is">
+              </div>
             </div>
 
             <div class="form-group">
@@ -240,15 +274,54 @@
             </div>
 
             <div class="form-group">
-              <label for="message">Message <span aria-hidden="true">*</span></label>
-              <textarea id="message" name="message" required placeholder="Tell us what you're looking for — products of interest, approximate quantities, target market, or any other details."></textarea>
+              <label for="message">Enquiry details <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" required minlength="10" maxlength="4000" placeholder="What are you looking for? Products you have in mind, the season, your market, or a design you would like us to print."></textarea>
             </div>
 
-            <button type="submit" class="btn-submit">Open email app</button>
+            <div class="form-group">
+              <label for="heard">How did you hear about us?</label>
+              <select id="heard" name="heard">
+                <option value="" selected>Select an option</option>
+                <option value="Google or other search">Google or other search</option>
+                <option value="AI assistant (ChatGPT, Gemini, etc.)">AI assistant (ChatGPT, Gemini, etc.)</option>
+                <option value="Email from PEXX">Email from PEXX</option>
+                <option value="Instagram">Instagram</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="Trade fair or event">Trade fair or event</option>
+                <option value="Recommended by someone">Recommended by someone</option>
+                <option value="Our journal">Our journal</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <!-- Honeypot: hidden from people and screen readers; bots fill it in. Do not rename (the Worker reads website_url). -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="website_url">Leave this field empty</label>
+              <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+            </div>
+
+            <!-- Filled by the script below. Empty strings are fine. -->
+            <input type="hidden" name="utm_source">
+            <input type="hidden" name="utm_medium">
+            <input type="hidden" name="utm_campaign">
+            <input type="hidden" name="utm_term">
+            <input type="hidden" name="utm_content">
+            <input type="hidden" name="landing_page">
+            <input type="hidden" name="referrer">
+
+            <div class="form-group consent">
+              <label for="consent">
+                <input type="checkbox" id="consent" name="consent" value="yes" required>
+                <span>I agree that PEXX may use these details to reply to my enquiry, keep a record of it for business follow-up, and see which pages brought me to the site. I can ask for my details to be deleted at any time by writing to info@poddarexp.com. See our <a href="/privacy/">privacy page</a>.</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn-submit">Send enquiry</button>
           </form>
 
+          <div class="form-error" id="form-error" role="alert" aria-live="assertive"></div>
           <div class="form-success" id="form-success" role="status" aria-live="polite">
-            If your email app opened, review and send your message there. Nothing is sent automatically. If it did not open, email info@poddarexp.com directly.
+            Thank you. Your enquiry has reached us and we will reply by email. If you do not hear from us, write to info@poddarexp.com.
           </div>
         </div>
 
@@ -303,7 +376,7 @@
         <div>
           <h2 id="location-heading">Based in Jaipur</h2>
           <div class="section-accent" aria-hidden="true"></div>
-          <p class="editorial">Printing, stitching and finishing happen in our own units in Jaipur, Rajasthan. Our artisans belong to families who have printed fabric by hand for generations.</p>
+          <p class="editorial">Printing, stitching and finishing happen in our own units in Jaipur, Rajasthan. Our artisans belong to families who print fabric by hand.</p>
           <p class="editorial" style="margin-top:1rem;">Buyers, designers, and visitors are welcome to arrange a visit to our units alongside a workshop session. Please <a href="mailto:info@poddarexp.com?subject=Visit%20our%20units" style="color:var(--accent-primary);border-bottom:1px solid var(--accent-secondary);text-decoration:none;">email us</a> to arrange a suitable time.</p>
         </div>
       </div>
@@ -313,7 +386,7 @@
 </main>
 
 <footer>
-  <address style="font-style:normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.</address>
+  <address style="font-style:normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br><a href="/privacy/">Privacy</a></address>
 </footer>
 
 <script>
@@ -335,13 +408,47 @@
       nav.classList.remove('open');
     }
   });
+</script>
 
-  // A mailto action cannot confirm receipt; explain the visitor's next step.
-  document.getElementById('contact-form').addEventListener('submit', () => {
-    setTimeout(() => {
-      document.getElementById('form-success').style.display = 'block';
-    }, 300);
-  });
+<script>
+  (function () {
+    var WORKER_URL = 'https://pexx-enquiry.anirudhpoddar.workers.dev/'; // must match the deployed Worker name (pexx-enquiry)
+    var form = document.getElementById('contact-form');
+    var ok = document.getElementById('form-success');
+    var err = document.getElementById('form-error');
+    var btn = form.querySelector('.btn-submit');
+    form.action = WORKER_URL;
+
+    // Attribution: first-touch values saved by Part D (if present), else this page's own address.
+    var saved = {};
+    try { saved = JSON.parse(localStorage.getItem('pexx_attr') || '{}'); } catch (e) {}
+    var q = new URLSearchParams(location.search);
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
+      form.elements[k].value = saved[k] || q.get(k) || '';
+    });
+    form.elements.landing_page.value = saved.landing_page || location.href;
+    form.elements.referrer.value = saved.referrer || document.referrer || '';
+
+    // Non-JavaScript submits come back here with ?sent=1.
+    if (q.get('sent') === '1') { form.style.display = 'none'; ok.style.display = 'block'; }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      err.style.display = 'none';
+      btn.disabled = true;
+      fetch(WORKER_URL, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then(function (r) { return r.json().then(function (j) { return { status: r.status, body: j }; }); })
+        .then(function (res) {
+          if (res.body.ok) { form.style.display = 'none'; ok.style.display = 'block'; ok.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+          var fe = new Error((res.body.errors || ['Something went wrong.']).join(' ')); fe.friendly = true; throw fe;
+        })
+        .catch(function (ex) {
+          err.textContent = (ex && ex.friendly ? ex.message : 'We could not send your message just now.') + ' You can also email info@poddarexp.com directly.';
+          err.style.display = 'block';
+          btn.disabled = false;
+        });
+    });
+  })();
 </script>
 
 </body>

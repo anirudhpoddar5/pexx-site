@@ -10,6 +10,10 @@
   <meta property="og:image" content="https://www.poddarexp.com/little-hero-collage.jpeg" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.poddarexp.com/little.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Block Printed Baby &amp; Kids Textiles, Wholesale | PEXX" />
+  <meta name="twitter:description" content="Quilts, swaddles, dohars, bed sets, backpacks and pouches for kids, hand block printed in our own units in Jaipur. For kids shops and brands." />
+  <meta name="twitter:image" content="https://www.poddarexp.com/little-hero-collage.jpeg" />
   <link rel="canonical" href="https://www.poddarexp.com/little.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -112,6 +116,8 @@
     @media (max-width: 500px) {
       .product-grid { grid-template-columns: 1fr; }
     }
+  /* tap-target-44 */
+    @media (max-width: 768px) { footer address a { display: inline-block; min-height: 44px; line-height: 44px; padding: 0 8px; } }
   </style>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
@@ -161,6 +167,21 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<script>
+  // Saves where the visitor first came from, once, so the contact form can report it later.
+  // Only saved when the address has a campaign tag (utm_*), so a plain first visit never blocks a later tagged one.
+  (function () {
+    try {
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var q = new URLSearchParams(location.search), a = { landing_page: location.href, referrer: document.referrer || '' }, tagged = false;
+      keys.forEach(function (k) { a[k] = q.get(k) || ''; if (a[k]) tagged = true; });
+      if (!tagged) return;
+      var old = JSON.parse(localStorage.getItem('pexx_attr') || 'null');
+      if (old && keys.some(function (k) { return old[k]; })) return;
+      localStorage.setItem('pexx_attr', JSON.stringify(a));
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
 
@@ -193,7 +214,7 @@
     <img src="little-hero-collage.jpeg" alt="Collage of hand block printed quilts, swaddles, and bed textiles for children" fetchpriority="high">
     <div class="page-hero-overlay">
       <h1>Block printed baby and kids textiles</h1>
-      <p>Soft cotton essentials for early years, calmer rooms, and the rituals that shape childhood.</p>
+      <p>Quilts, swaddles, dohars, backpacks, pouches and bed sets for kids shops and brands, hand block printed in our own units in Jaipur.</p>
     </div>
   </section>
 
@@ -201,10 +222,11 @@
     <div class="container">
       <div class="intro-grid">
         <div>
-          <h2 id="intro-heading">Made for Early Years</h2>
+          <h2 id="intro-heading">Baby and kids textiles, from the maker</h2>
           <div class="section-accent" aria-hidden="true"></div>
-          <p class="editorial">The Little range is built around softness, safety, and a gentler visual language for the nursery and beyond. Quilts, swaddles, bed sets, and accessories are imagined as everyday companions for sleep, travel, play, and storage.</p>
-          <p class="editorial" style="margin-top:1rem;">We use breathable cotton and skin-safe dyes, then bring in playful motifs with a softened hand so each piece feels practical for children while remaining warm, beautiful, and easy to live with.</p>
+          <p class="editorial">We make baby and kids textiles for shops, brands and importers. We print, stitch and finish them in our own units in Jaipur, so you deal with the maker and can ask for photographs of any stage while your order is made.</p>
+          <p class="editorial" style="margin-top:1rem;">Tell us what you have in mind. We suggest prints from our range, or carve new blocks for your idea. We print a sample, you approve it, and we match the full order to it. See <a href="/first-order/">how a first order works</a> and <a href="/custom-prints/">how your own print is made</a>.</p>
+          <p class="editorial" style="margin-top:1rem;">Kids bed sets are made for bulk and trade buyers only. They are coming soon on our retail shop.</p>
         </div>
         <img class="intro-img" src="little-intro-collage.jpeg" alt="Editorial collage of children's quilts, swaddles, and playful cotton prints" loading="lazy">
       </div>
@@ -241,8 +263,8 @@
         <div class="product-card">
           <img src="little-swaddles.jpeg" alt="Soft hand block printed swaddle wrapped around a sleeping baby" loading="lazy">
           <h3>Swaddles</h3>
-          <p>Breathable muslin swaddles in gentle animal prints, designed to feel feather-soft against newborn skin from the very first use.</p>
-          <span class="product-tag">Soft newborn layers</span>
+          <p>Hand block printed cotton muslin swaddles in gentle animal prints, with a soft handfeel.</p>
+          <span class="product-tag">Cotton muslin</span>
         </div>
 
         <div class="product-card">
@@ -276,8 +298,8 @@
         <div class="product-card">
           <img src="little-kids-bed-sets.jpeg" alt="Children's quilted bed set with bow print pillows and matching cover" loading="lazy">
           <h3>Kids Bed Sets</h3>
-          <p>Coordinated bed sets with quilted covers, pillows, and cushions that bring softness, character, and an elevated nursery feel.</p>
-          <span class="product-tag">Coordinated nursery styling</span>
+          <p>Kids bed sets in coordinated prints. Made for bulk and trade buyers only, and coming soon on our retail shop.</p>
+          <span class="product-tag">Bulk and trade only</span>
         </div>
 
       </div>
@@ -287,17 +309,17 @@
   <section class="cta-section" aria-labelledby="cta-heading">
     <div class="cta-inner">
       <div>
-        <h2 id="cta-heading">Discuss the Little Collection</h2>
-        <p>For baby and children's textiles developed around softness, safety, and a more elevated nursery aesthetic.</p>
+        <h2 id="cta-heading">Tell us what you're planning</h2>
+        <p>Tell us what you make and which products you have in mind, and we reply with prices on the products you name.</p>
       </div>
-      <a class="btn" href="mailto:info@poddarexp.com?subject=Little%20Range%20Enquiry&body=Products%20of%20interest:%0AApprox.%20order%20quantity:%0ATarget%20market:%0A">Make an enquiry</a>
+      <a class="btn" href="/contact.html">Tell us what you're planning</a>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <address style="font-style:normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.</address>
+  <address style="font-style:normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br><a href="/privacy/">Privacy</a></address>
 </footer>
 
 <script>

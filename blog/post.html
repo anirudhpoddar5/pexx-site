@@ -535,6 +535,8 @@
       letter-spacing: 0.06em; text-decoration: none; cursor: pointer;
       transition: border-color var(--transition), color var(--transition); }
     .share-btn:hover { border-color: var(--accent-secondary); color: var(--accent-secondary); }
+  /* tap-target-44 */
+    @media (max-width: 768px) { footer address a { display: inline-block; min-height: 44px; line-height: 44px; padding: 0 8px; } }
   </style>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
@@ -547,6 +549,21 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<script>
+  // Saves where the visitor first came from, once, so the contact form can report it later.
+  // Only saved when the address has a campaign tag (utm_*), so a plain first visit never blocks a later tagged one.
+  (function () {
+    try {
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var q = new URLSearchParams(location.search), a = { landing_page: location.href, referrer: document.referrer || '' }, tagged = false;
+      keys.forEach(function (k) { a[k] = q.get(k) || ''; if (a[k]) tagged = true; });
+      if (!tagged) return;
+      var old = JSON.parse(localStorage.getItem('pexx_attr') || 'null');
+      if (old && keys.some(function (k) { return old[k]; })) return;
+      localStorage.setItem('pexx_attr', JSON.stringify(a));
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -617,7 +634,7 @@
   </main>
 
   <footer>
-    <address style="font-style: normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.</address>
+    <address style="font-style: normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br><a href="/privacy/">Privacy</a></address>
   </footer>
 
   <script>

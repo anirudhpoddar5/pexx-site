@@ -10,6 +10,10 @@
   <meta property="og:image" content="https://www.poddarexp.com/wear-hero-collage.jpeg" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.poddarexp.com/wear.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Block Printed Cotton Clothing &amp; Kaftans, Wholesale | PEXX" />
+  <meta name="twitter:description" content="Kaftans, dresses, pyjama sets, kimonos and shirts, hand block printed and stitched in our own units in Jaipur. Private label and your own print welcome." />
+  <meta name="twitter:image" content="https://www.poddarexp.com/wear-hero-collage.jpeg" />
   <link rel="canonical" href="https://www.poddarexp.com/wear.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -115,6 +119,8 @@
       .page-hero { min-height: 68vh; }
       .product-grid { grid-template-columns: 1fr; }
     }
+  /* tap-target-44 */
+    @media (max-width: 768px) { footer address a { display: inline-block; min-height: 44px; line-height: 44px; padding: 0 8px; } }
   </style>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
@@ -164,6 +170,21 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<script>
+  // Saves where the visitor first came from, once, so the contact form can report it later.
+  // Only saved when the address has a campaign tag (utm_*), so a plain first visit never blocks a later tagged one.
+  (function () {
+    try {
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var q = new URLSearchParams(location.search), a = { landing_page: location.href, referrer: document.referrer || '' }, tagged = false;
+      keys.forEach(function (k) { a[k] = q.get(k) || ''; if (a[k]) tagged = true; });
+      if (!tagged) return;
+      var old = JSON.parse(localStorage.getItem('pexx_attr') || 'null');
+      if (old && keys.some(function (k) { return old[k]; })) return;
+      localStorage.setItem('pexx_attr', JSON.stringify(a));
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
 
@@ -302,7 +323,7 @@
 </main>
 
 <footer>
-  <address style="font-style:normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.</address>
+  <address style="font-style:normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br><a href="/privacy/">Privacy</a></address>
 </footer>
 
 <script>

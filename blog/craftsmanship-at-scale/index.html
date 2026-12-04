@@ -46,6 +46,32 @@
   "keywords": "quality control production exports handcrafted scale process"
 }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.poddarexp.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Journal",
+      "item": "https://www.poddarexp.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Keeping Craft Intact at Production Scale",
+      "item": "https://www.poddarexp.com/blog/craftsmanship-at-scale/"
+    }
+  ]
+}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
@@ -560,6 +586,8 @@
       letter-spacing: 0.06em; text-decoration: none; cursor: pointer;
       transition: border-color var(--transition), color var(--transition); }
     .share-btn:hover { border-color: var(--accent-secondary); color: var(--accent-secondary); }
+  /* tap-target-44 */
+    @media (max-width: 768px) { footer address a { display: inline-block; min-height: 44px; line-height: 44px; padding: 0 8px; } }
   </style>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
@@ -572,6 +600,21 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<script>
+  // Saves where the visitor first came from, once, so the contact form can report it later.
+  // Only saved when the address has a campaign tag (utm_*), so a plain first visit never blocks a later tagged one.
+  (function () {
+    try {
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var q = new URLSearchParams(location.search), a = { landing_page: location.href, referrer: document.referrer || '' }, tagged = false;
+      keys.forEach(function (k) { a[k] = q.get(k) || ''; if (a[k]) tagged = true; });
+      if (!tagged) return;
+      var old = JSON.parse(localStorage.getItem('pexx_attr') || 'null');
+      if (old && keys.some(function (k) { return old[k]; })) return;
+      localStorage.setItem('pexx_attr', JSON.stringify(a));
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -693,11 +736,11 @@
 
 <p>Sampling and colour approval come first, because they are cheap to fix and expensive to skip. After printing we wash-test, then check registration and print clarity across the run rather than on one flattering length. Finishing review covers stitching, labels and handfeel — the last of which no instrument reads. Somebody runs a hand across the surface, and they know what it should feel like because they made the sample.</p>
 
-<p>Dyes are azo-free and skin-safe on 100% cotton. The workshop runs zero-discharge and we keep water use down, which on a site that washes and sun-dries cloth every day is a working constraint rather than a slogan.</p>
+<p>Colour fastness in washing is something we protect, and some of our buyers have our fabric tested at the best independent labs.</p>
 
 <h2>How long it takes</h2>
 
-<p>Forty-five days is our standard, and up to sixty when the quantity is large, the fabric is heavier, or the weather turns. Cutting new blocks for your own design sits inside that window, at the front — not added on top of it. Drying between colours is the part nobody can buy their way past. You cannot pay to make the sun work faster. We go into this properly in <a href="/blog/how-long-does-a-block-print-order-take/">how long a block print order takes</a>.</p>
+<p>How long an order takes depends on the quantity, the fabric, the number of prints and whether your design needs new blocks. Carving new blocks for your own design happens at the front of the order. We go into this properly in <a href="/blog/how-long-does-a-block-print-order-take/">how long a block print order takes</a>.</p>
 
 <h2>The one thing to do on your first order</h2>
 
@@ -708,6 +751,8 @@
 <p>Tell us what you're planning — the piece, the quantity, the date it has to land — and we will tell you honestly whether we can hold it. <a href="/contact.html">Start a conversation with the workshop</a>.</p>
 
 <p>For a closer look at the choices behind that standard, read <a href="/blog/printed-cotton-fabric-quality/">what defines quality in hand block printed fabric</a>, from sourcing the right cloth to retaining fine print detail.</p>
+
+<p>The steps from your first message to the finished order are on <a href="/first-order/">how a first order works</a>, and short answers to common buyer questions are in the <a href="/trade-faq/">trade FAQ</a>.</p>
 
 </div>
       </article>
@@ -737,7 +782,7 @@
   </main>
 
   <footer>
-    <address style="font-style: normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.</address>
+    <address style="font-style: normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br><a href="/privacy/">Privacy</a></address>
   </footer>
 
     <script>

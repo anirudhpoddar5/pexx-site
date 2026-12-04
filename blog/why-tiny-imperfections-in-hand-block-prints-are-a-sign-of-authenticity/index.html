@@ -46,6 +46,32 @@
   "keywords": "hand block print imperfections authenticity handmade textile genuine block print fabric how to identify hand block print"
 }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.poddarexp.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Journal",
+      "item": "https://www.poddarexp.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Why Tiny Imperfections in Hand Block Prints Are a Sign of Authenticity",
+      "item": "https://www.poddarexp.com/blog/why-tiny-imperfections-in-hand-block-prints-are-a-sign-of-authenticity/"
+    }
+  ]
+}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
@@ -560,6 +586,8 @@
       letter-spacing: 0.06em; text-decoration: none; cursor: pointer;
       transition: border-color var(--transition), color var(--transition); }
     .share-btn:hover { border-color: var(--accent-secondary); color: var(--accent-secondary); }
+  /* tap-target-44 */
+    @media (max-width: 768px) { footer address a { display: inline-block; min-height: 44px; line-height: 44px; padding: 0 8px; } }
   </style>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
@@ -572,6 +600,21 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<script>
+  // Saves where the visitor first came from, once, so the contact form can report it later.
+  // Only saved when the address has a campaign tag (utm_*), so a plain first visit never blocks a later tagged one.
+  (function () {
+    try {
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var q = new URLSearchParams(location.search), a = { landing_page: location.href, referrer: document.referrer || '' }, tagged = false;
+      keys.forEach(function (k) { a[k] = q.get(k) || ''; if (a[k]) tagged = true; });
+      if (!tagged) return;
+      var old = JSON.parse(localStorage.getItem('pexx_attr') || 'null');
+      if (old && keys.some(function (k) { return old[k]; })) return;
+      localStorage.setItem('pexx_attr', JSON.stringify(a));
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -702,6 +745,8 @@
 
 <p>For buyers, designers, and retailers, understanding these nuances leads to better sourcing decisions. For anyone who wants to experience the process more closely, PEXX also hosts <a href="/workshops.html">block printing workshops and studio visits</a> that bring the craft into view.</p>
 
+<p>To see who makes the prints, read <a href="/about/">about Poddar Exports</a>. Short answers on colour and quality are in the <a href="/trade-faq/">trade FAQ</a>.</p>
+
 <h2>Frequently asked questions</h2>
 
 <h3>Are imperfections normal in hand block printing?</h3>
@@ -747,7 +792,7 @@
   </main>
 
   <footer>
-    <address style="font-style: normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.</address>
+    <address style="font-style: normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br><a href="/privacy/">Privacy</a></address>
   </footer>
 
     <script>

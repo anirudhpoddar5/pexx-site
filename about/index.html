@@ -4,12 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Poddar Exports: Hand Block Printing in Jaipur</title>
-  <meta name="description" content="Poddar Exports (PEXX): hand block printing in our own units in Jaipur, by artisan families who have printed fabric by hand for generations." />
+  <meta name="description" content="Poddar Exports (PEXX): hand block printing in our own units in Jaipur, by artisan families who print fabric by hand." />
   <meta property="og:title" content="About Poddar Exports: Hand Block Printing in Jaipur" />
-  <meta property="og:description" content="Poddar Exports (PEXX): hand block printing in our own units in Jaipur, by artisan families who have printed fabric by hand for generations." />
+  <meta property="og:description" content="Poddar Exports (PEXX): hand block printing in our own units in Jaipur, by artisan families who print fabric by hand." />
   <meta property="og:image" content="https://www.poddarexp.com/hero-pexx.jpeg" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.poddarexp.com/about/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About Poddar Exports: Hand Block Printing in Jaipur" />
+  <meta name="twitter:description" content="Poddar Exports (PEXX): hand block printing in our own units in Jaipur, by artisan families who print fabric by hand." />
+  <meta name="twitter:image" content="https://www.poddarexp.com/hero-pexx.jpeg" />
   <link rel="canonical" href="https://www.poddarexp.com/about/" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,11 +27,11 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
+      "@type": "AboutPage",
       "@id": "https://www.poddarexp.com/about/#webpage",
       "url": "https://www.poddarexp.com/about/",
       "name": "About Poddar Exports: Hand Block Printing in Jaipur",
-      "description": "Poddar Exports (PEXX): hand block printing in our own units in Jaipur, by artisan families who have printed fabric by hand for generations.",
+      "description": "Poddar Exports (PEXX): hand block printing in our own units in Jaipur, by artisan families who print fabric by hand.",
       "isPartOf": {
         "@id": "https://www.poddarexp.com/#website"
       },
@@ -51,6 +55,70 @@
           "item": "https://www.poddarexp.com/about/"
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.poddarexp.com/#organization",
+      "name": "Poddar Exports",
+      "alternateName": [
+        "PEXX",
+        "PEXX by Poddar Exports"
+      ],
+      "url": "https://www.poddarexp.com/",
+      "logo": "https://www.poddarexp.com/pexx-wordmark.png",
+      "description": "Hand block printing maker in Jaipur, India. Printing, stitching and finishing in our own units, for shops, brands, importers and hotels.",
+      "email": "info@poddarexp.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where are your textiles made?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Printing, stitching and finishing all happen in our own units in Jaipur, Rajasthan. You are welcome to visit, or to ask for photographs of any stage while your order is made. Tell us which stage you would like to see and roughly when, and we reply plainly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who prints the fabric?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our artisans belong to families who print fabric by hand. Every block is carved by hand, and we carve new blocks for a buyer's idea. The printer presses the carved block onto the fabric, press by press. Printing, stitching and finishing all happen in our own units in Jaipur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I visit your unit in Jaipur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, you are welcome to visit. Visitors can also try block printing at our unit in Jaipur and take home what they make, and we run group and corporate sessions too. Write to info@poddarexp.com to say when you will be in Jaipur and what you would like to see."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where have you sent your textiles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We have exported to Europe, the USA and Australia for years. We make for founder-led shops and brands, importers, wholesalers and hotels. Tell us what you make, the products you have in mind and your country when you write, and we reply plainly with prices straight from the maker."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I reach you?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Write to info@poddarexp.com with what you make, the products you have in mind and your country. We reply plainly, and prices come straight from the maker. If you are shopping in India for your own use, our retail shop is shop.poddarexp.com."
+          }
+        }
+      ]
     }
   ]
 }
@@ -63,11 +131,26 @@
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zeycr1ro2o");
   </script>
+<script>
+  // Saves where the visitor first came from, once, so the contact form can report it later.
+  // Only saved when the address has a campaign tag (utm_*), so a plain first visit never blocks a later tagged one.
+  (function () {
+    try {
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var q = new URLSearchParams(location.search), a = { landing_page: location.href, referrer: document.referrer || '' }, tagged = false;
+      keys.forEach(function (k) { a[k] = q.get(k) || ''; if (a[k]) tagged = true; });
+      if (!tagged) return;
+      var old = JSON.parse(localStorage.getItem('pexx_attr') || 'null');
+      if (old && keys.some(function (k) { return old[k]; })) return;
+      localStorage.setItem('pexx_attr', JSON.stringify(a));
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
 <header>
-  <a href="/" class="brand-lockup" aria-label="PEXX — go to homepage">
+  <a href="/" class="brand-lockup" aria-label="PEXX, go to homepage">
     <img src="/pexx-wordmark.png" alt="PEXX" class="logo-img">
     <span class="brand-note">Quiet Textiles for Considered Living</span>
   </a>
@@ -89,12 +172,10 @@
     <p class="crumbs"><a href="/">Home</a> / About</p>
     <h1>About Poddar Exports</h1>
     <p class="lede">Hand block printing in our own units in Jaipur.</p>
-  </section>
-<section class="band"><div class="container"><div class="prose"><h2>Who we are</h2><div class="section-accent" aria-hidden="true"></div><p>Poddar Exports (PEXX) is a hand block printing maker in Jaipur, Rajasthan. The owner is Ashwani Poddar. Ours is a family business, decades old.</p><p>Printing, stitching and finishing happen in our own units in Jaipur.</p></div></div></section><section class="band alt"><div class="container"><div class="prose"><h2>The artisans</h2><div class="section-accent" aria-hidden="true"></div><p>Our artisans, women and men, belong to families who have printed fabric by hand for generations. Every block is carved by hand, and we carve new blocks for a buyer's idea.</p></div></div></section><section class="band"><div class="container"><div class="prose"><h2>Facts at a glance</h2><div class="section-accent" aria-hidden="true"></div><ul><li>Hand block printing maker in Jaipur, Rajasthan, India.</li><li>Printing, stitching and finishing in our own units.</li><li>We print a sample, the buyer approves it, and we match the full order to it.</li><li>Prices straight from the maker.</li><li>We have sent our textiles to shops and brands in Europe, the USA and Australia for many years.</li><li>Contact: <a href="mailto:info@poddarexp.com">info@poddarexp.com</a></li><li>Retail shop in India: <a href="https://shop.poddarexp.com">shop.poddarexp.com</a></li></ul></div></div></section>
-
+  </section><section class="band"><div class="container"><div class="prose"><h2>Who we are</h2><div class="section-accent" aria-hidden="true"></div><p>Poddar Exports (PEXX) is a hand block printing maker in Jaipur, Rajasthan. The owner is Ashwani Poddar.</p><p>Printing, stitching and finishing happen in our own units in Jaipur. We make bedding, table linen, kids textiles, bags and pouches, and clothing for founder-led shops and brands, importers, wholesalers and hotels. See <a href="/wholesale/">wholesale</a> for the ranges, or <a href="/private-label/">own label</a> if you sell under your own name.</p></div></div></section><section class="band alt"><div class="container"><div class="prose"><h2>The artisans</h2><div class="section-accent" aria-hidden="true"></div><figure style="margin:0 0 1.5rem"><img src="/assets/process/block-library.jpg" alt="A stack of hand-carved printing blocks in different patterns" width="1192" height="1200" loading="lazy" style="width:100%;max-width:420px;height:auto"><figcaption style="font-size:.85rem;color:var(--text-muted);margin-top:.4rem">Hand-carved printing blocks.</figcaption></figure><p>Our artisans belong to families who print fabric by hand. Every block is carved by hand, and we carve new blocks for a buyer's idea.</p><p>The printer presses the carved block onto the fabric, press by press.</p></div></div></section><section class="band"><div class="container"><div class="prose"><h2>How we work</h2><div class="section-accent" aria-hidden="true"></div><figure style="margin:0 0 1.5rem"><img src="/assets/process/fabric-samples.jpg" alt="Block printed fabric samples in orange, pink, yellow and blue florals laid out on a table" width="1200" height="1200" loading="lazy" style="width:100%;max-width:420px;height:auto"><figcaption style="font-size:.85rem;color:var(--text-muted);margin-top:.4rem">Printed fabric samples on the table.</figcaption></figure><p>We print a sample, you approve it, and we match the full order to it. When you reorder a print, we match it to the same sample you approved before.</p><p>Colour fastness in washing is something we protect, because what you sell will be washed again and again. Some of our buyers have our fabric tested at the best independent labs.</p><p>The steps are on <a href="/first-order/">how a first order works</a>.</p></div></div></section><section class="band alt"><div class="container"><div class="prose"><h2>Visit and photographs</h2><div class="section-accent" aria-hidden="true"></div><p>You are welcome to visit our unit in Jaipur. Visitors can try block printing and take home what they make, and we run group and corporate sessions too. See <a href="/workshops.html">block printing workshops</a>.</p><p>You can also ask for photographs of any stage while your order is made. Write to <a href="mailto:info@poddarexp.com">info@poddarexp.com</a> and tell us what you would like to see.</p></div></div></section><section class="band"><div class="container"><div class="prose"><h2>Where we have sent textiles</h2><div class="section-accent" aria-hidden="true"></div><p>We have exported to Europe, the USA and Australia for years.</p></div></div></section><section class="band alt"><div class="container"><div class="prose"><h2>Facts at a glance</h2><div class="section-accent" aria-hidden="true"></div><ul><li>Hand block printing maker in Jaipur, Rajasthan, India.</li><li>Printing, stitching and finishing in our own units.</li><li>We print a sample, the buyer approves it, and we match the full order to it.</li><li>Prices straight from the maker.</li><li>We have exported to Europe, the USA and Australia for years.</li><li>Contact: <a href="mailto:info@poddarexp.com">info@poddarexp.com</a></li><li>Retail shop in India: <a href="https://shop.poddarexp.com">shop.poddarexp.com</a></li></ul></div></div></section><section class="band"><div class="container"><div class="prose"><h2>Questions buyers ask</h2><div class="section-accent" aria-hidden="true"></div><h3 class="faq-q">Where are your textiles made?</h3><p class="faq-a">Printing, stitching and finishing all happen in our own units in Jaipur, Rajasthan. You are welcome to visit, or to ask for photographs of any stage while your order is made. Tell us which stage you would like to see and roughly when, and we reply plainly.</p><h3 class="faq-q">Who prints the fabric?</h3><p class="faq-a">Our artisans belong to families who print fabric by hand. Every block is carved by hand, and we carve new blocks for a buyer's idea. The printer presses the carved block onto the fabric, press by press. Printing, stitching and finishing all happen in our own units in Jaipur.</p><h3 class="faq-q">Can I visit your unit in Jaipur?</h3><p class="faq-a">Yes, you are welcome to visit. Visitors can also try block printing at our unit in Jaipur and take home what they make, and we run group and corporate sessions too. Write to <a href="mailto:info@poddarexp.com">info@poddarexp.com</a> to say when you will be in Jaipur and what you would like to see.</p><h3 class="faq-q">Where have you sent your textiles?</h3><p class="faq-a">We have exported to Europe, the USA and Australia for years. We make for founder-led shops and brands, importers, wholesalers and hotels. Tell us what you make, the products you have in mind and your country when you write, and we reply plainly with prices straight from the maker.</p><h3 class="faq-q">How do I reach you?</h3><p class="faq-a">Write to <a href="mailto:info@poddarexp.com">info@poddarexp.com</a> with what you make, the products you have in mind and your country. We reply plainly, and prices come straight from the maker. If you are shopping in India for your own use, our retail shop is <a href="https://shop.poddarexp.com">shop.poddarexp.com</a>.</p></div></div></section><section class="band alt"><div class="container"><div class="prose"><h2>Tell us what you're planning</h2><div class="section-accent" aria-hidden="true"></div><p>Tell us what you make and which products you have in mind, and we reply with prices on the products you name.</p><p><a class="btn-trade" href="/contact.html">Tell us what you're planning</a> <a class="btn-trade ghost" href="/wholesale/">Wholesale</a> <a class="btn-trade ghost" href="/private-label/">Own label</a></p></div></div></section><section class="band"><div class="container"><div class="prose"><h2>Related reading</h2><div class="section-accent" aria-hidden="true"></div><p><a href="/blog/why-tiny-imperfections-in-hand-block-prints-are-a-sign-of-authenticity/">Why tiny imperfections in hand block prints are a sign of authenticity</a>. What a hand-pressed repeat looks like up close.</p></div></div></section>
 </main>
 <footer>
-  <address style="font-style:normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br>Shopping in India? <a href="https://shop.poddarexp.com">Visit our retail shop</a>.<br><a href="https://www.instagram.com/poddar.exports/">Instagram</a> &middot; <a href="https://www.linkedin.com/company/114304431/">LinkedIn</a></address>
+  <address style="font-style:normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br>Shopping in India? <a href="https://shop.poddarexp.com">Visit our retail shop</a>.<br><a href="/wholesale/">Wholesale</a> &middot; <a href="/private-label/">Own label</a> &middot; <a href="https://www.instagram.com/poddar.exports/">Instagram</a> &middot; <a href="https://www.linkedin.com/company/114304431/">LinkedIn</a> &middot; <a href="/privacy/">Privacy</a></address>
 </footer>
 <script>
   const toggle=document.querySelector('.nav-toggle'),nav=document.querySelector('#primary-nav');

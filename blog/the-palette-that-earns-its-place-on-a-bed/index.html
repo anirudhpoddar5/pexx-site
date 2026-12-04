@@ -46,6 +46,32 @@
   "keywords": "AW 2026 27 home palette Pantone NYFW WGSN Coloro floral block print bedcovers cushions colour palette Sanganeri repeat hand block print textile colour trend"
 }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.poddarexp.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Journal",
+      "item": "https://www.poddarexp.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "The Palette That Earns Its Place on a Bed",
+      "item": "https://www.poddarexp.com/blog/the-palette-that-earns-its-place-on-a-bed/"
+    }
+  ]
+}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
@@ -560,6 +586,8 @@
       letter-spacing: 0.06em; text-decoration: none; cursor: pointer;
       transition: border-color var(--transition), color var(--transition); }
     .share-btn:hover { border-color: var(--accent-secondary); color: var(--accent-secondary); }
+  /* tap-target-44 */
+    @media (max-width: 768px) { footer address a { display: inline-block; min-height: 44px; line-height: 44px; padding: 0 8px; } }
   </style>
   <!-- Microsoft Clarity -->
   <script type="text/javascript">
@@ -572,6 +600,21 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<script>
+  // Saves where the visitor first came from, once, so the contact form can report it later.
+  // Only saved when the address has a campaign tag (utm_*), so a plain first visit never blocks a later tagged one.
+  (function () {
+    try {
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var q = new URLSearchParams(location.search), a = { landing_page: location.href, referrer: document.referrer || '' }, tagged = false;
+      keys.forEach(function (k) { a[k] = q.get(k) || ''; if (a[k]) tagged = true; });
+      if (!tagged) return;
+      var old = JSON.parse(localStorage.getItem('pexx_attr') || 'null');
+      if (old && keys.some(function (k) { return old[k]; })) return;
+      localStorage.setItem('pexx_attr', JSON.stringify(a));
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -712,6 +755,8 @@
 
 <p>It is the kind of palette that works in a Jaipur haveli and in a London bedroom with painted shutters. That is the commercial test for a hand block print in today's wholesale market: it has to travel.</p>
 
+<p>If you want a palette like this in your own range, see our <a href="/interiors.html">bedding and table linen range</a>, and <a href="/custom-prints/">how your own print is made</a>.</p>
+
 <h2>A Note on How We Source Colour</h2>
 
 <p>Each shade in this palette is traceable to a verified trend authority — Pantone's NYFW AW26/27 runway report and WGSN's Coloro AW26/27 seasonal forecast. We work from primary sources because colour direction for export collections needs to hold for 12–18 months. A shade that is trending on Instagram in June may not be the shade a European buyer is sourcing for February delivery.</p>
@@ -750,7 +795,7 @@
   </main>
 
   <footer>
-    <address style="font-style: normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.</address>
+    <address style="font-style: normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br><a href="/privacy/">Privacy</a></address>
   </footer>
 
     <script>
