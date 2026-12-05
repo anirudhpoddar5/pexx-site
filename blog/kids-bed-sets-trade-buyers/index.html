@@ -781,5 +781,9 @@
       });
     }());
   </script>
+<!-- pexx-concierge -->
+<style>#pxc-btn{position:fixed;right:16px;bottom:16px;z-index:2147482999;min-width:56px;height:56px;padding:0 20px;border:0;border-radius:28px;background:#362A22;color:#FBF7F0;font:600 15px/1 Manrope,system-ui,sans-serif;box-shadow:0 6px 20px rgba(43,36,31,.3);cursor:pointer;transition:bottom .3s ease,opacity .2s ease}#pxc-btn:focus-visible{outline:3px solid #B48D59;outline-offset:3px}@media print{#pxc-btn{display:none}}#pxc-btn.pxc-av{width:56px;padding:0;border-radius:50%;border:2px solid #FBF7F0;overflow:hidden}#pxc-btn.pxc-av img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}</style>
+<button id="pxc-btn" class="pxc-av" type="button" aria-label="Chat with PEXX" aria-expanded="false" aria-controls="pxc-panel"><img alt="" width="56" height="56" decoding="async"></button>
+<script>(function(){var b=document.getElementById('pxc-btn');window.addEventListener('load',function(){var i=b.firstChild;i.src='https://pexx-concierge.anirudhpoddar.workers.dev/avatar/b2b.webp'});function load(){b.removeEventListener('click',load);var s=document.createElement('script');s.src='https://pexx-concierge.anirudhpoddar.workers.dev/widget.js';s.async=true;s.dataset.api='https://pexx-concierge.anirudhpoddar.workers.dev';s.dataset.site='b2b';s.dataset.lang='en';s.dataset.enquiry='https://pexx-enquiry.anirudhpoddar.workers.dev/';s.dataset.avatar='https://pexx-concierge.anirudhpoddar.workers.dev/avatar/b2b.webp';s.onerror=function(){location.href='mailto:info@poddarexp.com'};document.head.appendChild(s)}b.addEventListener('click',load)})();</script>
 </body>
 </html>
