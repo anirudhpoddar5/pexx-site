@@ -1,0 +1,26 @@
+/* Extra styles for the /fr/ and /it/ hubs only (loaded after trade.css). */
+.lang-bar{max-width:1200px;margin:0 auto;padding:.6rem 4rem 0;font-size:.82rem}
+.lang-bar a,.lang-foot a{color:var(--accent-primary);text-decoration:none;border-bottom:1px solid var(--border-soft);padding:.35rem .15rem;display:inline-block;min-height:44px;line-height:1.9}
+.lang-bar a[aria-current="page"],.lang-foot a[aria-current="page"]{border-bottom-color:var(--accent-secondary);font-weight:600}
+.lang-foot{margin-top:.8rem}
+.prose.wide{max-width:1100px}
+.hub-fig{margin:0 0 1.5rem}.hub-fig img{width:100%;height:auto;max-height:440px;object-fit:cover}
+.hub-fig figcaption{font-size:.85rem;color:var(--text-muted);margin-top:.4rem}
+.range-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:1.5rem}
+.range-card{display:flex;flex-direction:column;text-decoration:none;color:var(--accent-primary);border:1px solid var(--border-soft);background:rgba(251,247,240,.62);padding:0 0 1rem;border-bottom:1px solid var(--border-soft)!important}
+.range-card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;margin-bottom:.9rem}
+.range-card strong{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:500;padding:0 1rem}
+.range-card span{font-size:.82rem;color:var(--text-muted);padding:.3rem 1rem 0}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.form-group label{text-transform:none;letter-spacing:0}
+.form-group select{background:#fff}
+.btn-submit{display:inline-block;padding:.9rem 2.4rem;background:var(--accent-primary);color:#fff;font:500 .85rem 'Manrope',sans-serif;letter-spacing:.06em;border:none;cursor:pointer;margin-top:.5rem;min-height:44px}
+.btn-submit[disabled]{opacity:.6;cursor:wait}
+.hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-group.consent label{display:flex;gap:.6rem;align-items:flex-start;font-size:.85rem}
+.form-group.consent input{width:auto;margin-top:.25rem}
+.form-error{display:none;background:#FBF0EE;border:1px solid #E6C3BC;padding:1rem 1.25rem;margin-top:1rem;font-size:.9rem;color:#7A2E22}
+.form-success{display:none;background:#F0F7F0;border:1px solid #C3DFC3;padding:1.5rem;margin-top:1.5rem;font-size:.9rem;color:#2D5A2D}
+.clarity-note{font-size:.8rem;margin-top:1.4rem}
+@media(max-width:900px){.lang-bar{padding:.4rem 1.5rem 0}.range-cards{grid-template-columns:1fr 1fr}.form-row{grid-template-columns:1fr}}
+@media(max-width:520px){.range-cards{grid-template-columns:1fr}}
