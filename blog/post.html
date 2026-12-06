@@ -564,31 +564,35 @@
     } catch (e) {}
   })();
 </script>
+<link rel="stylesheet" href="/assets/lux.css">
+<script src="/assets/lux.js" defer></script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header>
-    <a href="/" class="brand-lockup" aria-label="PEXX — go to homepage">
-      <img src="../pexx-wordmark.png" alt="PEXX" class="logo-img">
-      <span class="brand-note">Quiet Textiles for Considered Living</span>
-    </a>
-    <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation">
-      <span></span><span></span><span></span>
-    </button>
-    <nav id="primary-nav" aria-label="Primary navigation">
-      <a href="/">Home</a>
-    <a href="/interiors.html">Bedding &amp; Table Linen</a>
-    <a href="/little.html">Baby &amp; Kids</a>
-    <a href="/wear.html">Clothing</a>
-    <a href="/carry.html">Bags &amp; Pouches</a>
-    <a href="/wholesale/">Wholesale</a>
-    <a href="/private-label/">Private label</a>
-    <a href="/workshops.html">Workshops</a>
-    <a href="/blog/" aria-current="page">Journal</a>
-    <a href="/contact.html" class="nav-cta">Contact</a>
-    </nav>
-  </header>
+  <div class="lx-head" role="banner">
+  <div class="lx-bar">
+    <a href="/" class="lx-brand" aria-label="PEXX, go to homepage"><img src="/pexx-wordmark.png" alt="PEXX" width="787" height="309"></a>
+    <div class="lx-nav" id="lx-nav" role="navigation" aria-label="Primary navigation">
+      <div class="lx-dd">
+        <button type="button" class="lx-dd-btn" aria-expanded="false" aria-controls="lx-coll">Collections <svg class="lx-chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+        <div class="lx-dd-panel" id="lx-coll">
+          <a href="/interiors.html">Bedding &amp; Table Linen</a>
+          <a href="/little.html">Baby &amp; Kids</a>
+          <a href="/wear.html">Clothing</a>
+          <a href="/carry.html">Bags &amp; Pouches</a>
+        </div>
+      </div>
+      <a href="/wholesale/">Wholesale</a>
+      <a href="/private-label/">Private label</a>
+      <a href="/workshops.html">Workshops</a>
+      <a href="/blog/" aria-current="page">Journal</a>
+      <a class="lx-cta lx-cta-m" href="/contact.html">Enquire</a>
+    </div>
+    <a class="lx-cta" href="/contact.html">Enquire</a>
+    <button type="button" class="lx-burger" aria-controls="lx-nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</div>
 
   <main id="main-content" class="page">
     <div id="article-shell" class="article-shell" hidden>
@@ -640,8 +644,8 @@
 
   <script>
     (function () {
-      const toggle = document.querySelector('.nav-toggle');
-      const nav = document.querySelector('#primary-nav');
+      const toggle = document.createElement('button');
+      const nav = document.createElement('div');
       const articleShell = document.querySelector('#article-shell');
       const errorCard = document.querySelector('#error-card');
       const postTitle = document.querySelector('#post-title');

@@ -193,32 +193,36 @@
     } catch (e) {}
   })();
 </script>
+<link rel="stylesheet" href="/assets/lux.css">
+<script src="/assets/lux.js" defer></script>
 </head>
 <body>
 
 <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<header>
-  <a href="/" class="brand-lockup" aria-label="PEXX — go to homepage">
-    <img src="pexx-wordmark.png" alt="PEXX" class="logo-img">
-    <span class="brand-note">Quiet Textiles for Considered Living</span>
-  </a>
-  <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation">
-    <span></span><span></span><span></span>
-  </button>
-  <nav id="primary-nav" aria-label="Primary navigation">
-    <a href="/">Home</a>
-    <a href="/interiors.html">Bedding &amp; Table Linen</a>
-    <a href="/little.html">Baby &amp; Kids</a>
-    <a href="/wear.html">Clothing</a>
-    <a href="/carry.html">Bags &amp; Pouches</a>
-    <a href="/wholesale/">Wholesale</a>
-    <a href="/private-label/">Private label</a>
-    <a href="/workshops.html">Workshops</a>
-    <a href="/blog/">Journal</a>
-    <a href="/contact.html" class="nav-cta" aria-current="page">Contact</a>
-  </nav>
-</header>
+<div class="lx-head" role="banner">
+  <div class="lx-bar">
+    <a href="/" class="lx-brand" aria-label="PEXX, go to homepage"><img src="/pexx-wordmark.png" alt="PEXX" width="787" height="309"></a>
+    <div class="lx-nav" id="lx-nav" role="navigation" aria-label="Primary navigation">
+      <div class="lx-dd">
+        <button type="button" class="lx-dd-btn" aria-expanded="false" aria-controls="lx-coll">Collections <svg class="lx-chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+        <div class="lx-dd-panel" id="lx-coll">
+          <a href="/interiors.html">Bedding &amp; Table Linen</a>
+          <a href="/little.html">Baby &amp; Kids</a>
+          <a href="/wear.html">Clothing</a>
+          <a href="/carry.html">Bags &amp; Pouches</a>
+        </div>
+      </div>
+      <a href="/wholesale/">Wholesale</a>
+      <a href="/private-label/">Private label</a>
+      <a href="/workshops.html">Workshops</a>
+      <a href="/blog/">Journal</a>
+      <a class="lx-cta lx-cta-m" href="/contact.html">Enquire</a>
+    </div>
+    <a class="lx-cta" href="/contact.html" aria-current="page">Enquire</a>
+    <button type="button" class="lx-burger" aria-controls="lx-nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</div>
 
 <main id="main-content">
 
@@ -390,26 +394,7 @@
   <address style="font-style:normal;">&copy; PEXX &ndash; Poddar Exports. Crafted in India.<br><a href="/privacy/">Privacy</a></address>
 </footer>
 
-<script>
-  // Mobile nav
-  const toggle = document.querySelector('.nav-toggle');
-  const nav = document.querySelector('#primary-nav');
-  toggle.addEventListener('click', () => {
-    const open = toggle.getAttribute('aria-expanded') === 'true';
-    toggle.setAttribute('aria-expanded', String(!open));
-    nav.classList.toggle('open', !open);
-  });
-  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-    toggle.setAttribute('aria-expanded', 'false');
-    nav.classList.remove('open');
-  }));
-  document.addEventListener('click', e => {
-    if (!nav.contains(e.target) && !toggle.contains(e.target)) {
-      toggle.setAttribute('aria-expanded', 'false');
-      nav.classList.remove('open');
-    }
-  });
-</script>
+
 
 <script>
   (function () {
