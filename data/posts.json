@@ -1,5 +1,116 @@
 [
   {
+    "id": "minimum-order-block-printed-textiles",
+    "slug": "minimum-order-block-printed-textiles",
+    "title": "Minimum Order for Block Printed Textiles: Per Print or Style",
+    "seoTitle": "Minimum Order for Block Printed Textiles: Per Print or Style",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Our minimum is typically around 50 pieces per print or style, flexible on a first order; the exact minimum varies by product and print. What it means, and what to tell us first.",
+    "metaDescription": "Minimum order typically around 50 pieces per print or style, flexible on a first order; the exact minimum varies by product and print.",
+    "image": "/assets/blog/brief-a-block-print-sample/hero.webp",
+    "imageAlt": "A white fabric sheet printed with many different small floral and geometric block print samples",
+    "file": "/posts/minimum-order-block-printed-textiles.html",
+    "category": "Sourcing",
+    "keywords": "minimum order block printed textiles MOQ per print per style first order flexible custom block print Jaipur wholesale",
+    "faq": [
+      {
+        "question": "What is your minimum order for block printed textiles?",
+        "answer": "Typically around 50 pieces per print or style, and we stay flexible on a first order. The exact minimum varies by product and print, so tell us the products you have in mind and we say what suits."
+      },
+      {
+        "question": "Is the minimum per print or per order?",
+        "answer": "It is looked at for each print or style, not once for the whole order. Tell us how many prints or styles you want to start with, and we say what suits a first order."
+      },
+      {
+        "question": "Can a small shop place a first order?",
+        "answer": "Yes. We value relationships built over time and stay flexible on a first order. Whatever the size of your shop, a first order starts with a sample you approve."
+      },
+      {
+        "question": "What changes the minimum?",
+        "answer": "The product and the print. Products are made differently, and each print has its own blocks and colours, so the exact minimum varies. Tell us what you plan and we answer for your order."
+      },
+      {
+        "question": "Is the sample paid for?",
+        "answer": "Yes. Samples are paid for. The cost is adjusted against your first order."
+      }
+    ]
+  },
+  {
+    "id": "who-owns-custom-block-print-blocks",
+    "slug": "who-owns-custom-block-print-blocks",
+    "title": "Who Owns the Blocks? Exclusive Custom Blocks and Reorders",
+    "seoTitle": "Who Owns the Blocks? Exclusive Custom Blocks and Reorders",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Custom blocks you pay for stay exclusive to your brand and are stored for your reorders. How carving is billed, and what to ask any maker.",
+    "metaDescription": "Custom block print blocks you pay for stay exclusive to your brand and are stored for reorders. How carving is billed, and what to ask any maker.",
+    "image": "/assets/blog/who-prints-your-block-print-order/hero.webp",
+    "imageAlt": "A stack of hand-carved printing blocks in different patterns",
+    "file": "/posts/who-owns-custom-block-print-blocks.html",
+    "category": "Sourcing",
+    "keywords": "who owns custom block print blocks exclusive blocks block carving cost reorder custom print wholesale Jaipur",
+    "faq": [
+      {
+        "question": "Are custom blocks exclusive to my brand?",
+        "answer": "Yes. Custom blocks that you pay for stay exclusive to your brand, and we store them for your reorders. This is how we work with a buyer, not a legal opinion."
+      },
+      {
+        "question": "What does a new block cost?",
+        "answer": "Block carving is billed at actual cost, and we quote it to you before any carving starts. We do not publish a fixed block price. Tell us the design you have in mind, and we quote that design."
+      },
+      {
+        "question": "Who keeps the blocks after they are carved?",
+        "answer": "We store them, for your reorders. When you reorder a print, we match it to the same sample you approved before."
+      },
+      {
+        "question": "Can I change a print after the blocks are carved?",
+        "answer": "Yes, but any change to a print needs a new block. To add a monogram or alter a motif, we carve a new block by hand, print a sample for you to approve, and match the full order to it."
+      },
+      {
+        "question": "Are blocks for a print you already have exclusive too?",
+        "answer": "No. Exclusive applies to custom blocks that you pay for. A print we already have was not carved for you, so if you want blocks that stay exclusive to your brand, we carve new blocks for your idea."
+      }
+    ]
+  },
+  {
+    "id": "first-order-timeline-block-print",
+    "slug": "first-order-timeline-block-print",
+    "title": "First Order Timeline: From Sample to Bulk Production",
+    "seoTitle": "First Order Timeline: From Sample to Bulk Production",
+    "date": "2026-12-17",
+    "readTime": "3 min read",
+    "excerpt": "Sampling typically takes around 2 weeks and bulk production 45 to 60 days after sample approval. Design development and new block carving are not included, and timelines depend on print complexity, product type and quantity.",
+    "metaDescription": "Sampling typically around 2 weeks, bulk 45 to 60 days after approval, excluding design development and new block carving. Depends on print, product, quantity.",
+    "image": "/assets/blog/how-long-does-a-block-print-order-take/hero.jpg",
+    "imageAlt": "Hand-carved printing blocks resting on trays of blue and red printing colour at a Jaipur workshop",
+    "file": "/posts/first-order-timeline-block-print.html",
+    "category": "Sourcing",
+    "keywords": "block print first order timeline sampling time bulk production lead time after sample approval Ex-Factory FOB custom block print Jaipur",
+    "faq": [
+      {
+        "question": "How long does sampling take?",
+        "answer": "Typically around 2 weeks. Samples are paid for, and the cost is adjusted against your first order. Design development and new block carving are not included, and the final timeline depends on print complexity, product type and quantity."
+      },
+      {
+        "question": "How long does bulk production take?",
+        "answer": "Typically 45 to 60 days after you approve the sample. Design development and new block-carving time are not included, and the final timeline depends on print complexity, product type and quantity."
+      },
+      {
+        "question": "What is not included in the timeline?",
+        "answer": "Design development and new block-carving time are not included. Neither is the time on the road or at sea after the order is packed. We confirm the timeline for your order when we quote."
+      },
+      {
+        "question": "Do you quote Ex-Factory or FOB?",
+        "answer": "We quote Ex-Factory or FOB, whichever you prefer. Payment terms and export details are agreed with you one to one."
+      },
+      {
+        "question": "Is the timeline a guarantee?",
+        "answer": "No. These are typical timelines, not a guarantee. The final timeline depends on print complexity, product type and quantity, and we confirm it for your order when we quote."
+      }
+    ]
+  },
+  {
     "id": "brief-a-block-print-sample",
     "slug": "brief-a-block-print-sample",
     "title": "How to Brief a Block Print So the Sample Comes Back Right",
