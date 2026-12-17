@@ -387,7 +387,7 @@
   <section class="location-section" aria-labelledby="location-heading">
     <div class="container">
       <div class="location-grid">
-        <img class="location-img" src="production-qc.jpg" alt="Inside the PEXX production facility — artisans working at printing tables" loading="lazy">
+        <img class="location-img" src="production-qc.jpg" alt="Inside a PEXX printing unit in Jaipur, artisans working at printing tables" loading="lazy">
         <div>
           <h2 id="location-heading">Based in Jaipur</h2>
           <div class="section-accent" aria-hidden="true"></div>
@@ -444,6 +444,20 @@
           btn.disabled = false;
         });
     });
+  })();
+</script>
+
+<script>
+  // Pre-fills the enquiry message when a product card sends the visitor here (?interest=carry&item=tote-bags).
+  // Allow-list for the category, [a-z0-9-] only for the item, and the value is set as text, never as HTML.
+  (function () {
+    var labels = { carry: 'Bags and pouches', interiors: 'Bedding and table linen', little: 'Baby and kids', wear: 'Clothing' };
+    var ta = document.getElementById('message');
+    var q = new URLSearchParams(location.search);
+    var cat = q.get('interest'), item = q.get('item') || '';
+    if (!ta || ta.value.trim() || !cat || !Object.prototype.hasOwnProperty.call(labels, cat)) return;
+    var name = /^[a-z0-9-]+$/.test(item) ? item.split('-').filter(Boolean).map(function (w) { return w.charAt(0).toUpperCase() + w.slice(1); }).join(' ') : '';
+    ta.value = 'I am interested in: ' + (name ? name + ' (' + labels[cat] + ')' : labels[cat]) + '.\n\n';
   })();
 </script>
 

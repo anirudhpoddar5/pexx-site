@@ -69,7 +69,8 @@
     /* PRODUCT GRID */
     .products-section { background: var(--bg-main); }
     .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 3rem; }
-    .product-card { display: flex; flex-direction: column; }
+    .product-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; cursor: pointer; }
+    .product-card:focus-visible { outline: 2px solid var(--accent-secondary); outline-offset: 4px; }
     .product-card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; margin-bottom: 1rem; transition: opacity var(--transition); }
     .product-card:hover img { opacity: 0.85; }
     .product-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; font-weight: 500; margin-bottom: 0.25rem; }
@@ -314,47 +315,47 @@
       <div class="section-accent" aria-hidden="true"></div>
       <div class="product-grid">
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=interiors&amp;item=bedcover-sets" aria-label="Ask about Bedcover Sets">
           <img src="interiors-bedcover-set.jpeg" alt="Hand block printed bedcover set in soft blue floral motifs" loading="lazy">
           <h3>Bedcover Sets</h3>
           <p>Bedcover sets with pillows and cushions, printed to go together. Tell us the pieces and colours you have in mind.</p>
           <span class="product-tag">Printed to go together</span>
-        </div>
+        </a>
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=interiors&amp;item=quilts" aria-label="Ask about Quilts">
           <img src="interiors-quilt.jpeg" alt="Hand block printed quilt with floral quilting and bordered edge" loading="lazy">
           <h3>Quilts</h3>
           <p>Quilted layers with floral motifs and a bordered edge.</p>
           <span class="product-tag">Quilted</span>
-        </div>
+        </a>
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=interiors&amp;item=dohars" aria-label="Ask about Dohars">
           <img src="interiors-dohar.jpeg" alt="Hand block printed dohar folded across a bed in blush tones" loading="lazy">
           <h3>Dohars</h3>
           <p>Dohars for layering, in soft block prints.</p>
           <span class="product-tag">Dohars</span>
-        </div>
+        </a>
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=interiors&amp;item=table-linen" aria-label="Ask about Table Linen">
           <img src="interiors-table-linen.jpeg" alt="Hand block printed tablecloth styled with plates and ceramic tableware" loading="lazy">
           <h3>Table Linen</h3>
           <p>Tablecloths in floral block prints.</p>
           <span class="product-tag">Tablecloths</span>
-        </div>
+        </a>
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=interiors&amp;item=table-runners-napkins-mats" aria-label="Ask about Table Runners, Napkins &amp; Mats">
           <img src="interiors-table-runners-napkins-mats.jpeg" alt="Hand block printed table runner with matching napkins and placemats" loading="lazy">
           <h3>Table Runners, Napkins &amp; Mats</h3>
           <p>Runner, placemat and napkin sets, printed to go with a tablecloth.</p>
           <span class="product-tag">Coordinated table sets</span>
-        </div>
+        </a>
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=interiors&amp;item=quilted-bedcovers" aria-label="Ask about Quilted Bedcovers">
           <img src="interiors-quilted-bedcovers.jpeg" alt="Quilted hand block printed bedcover in soft blush floral stripes" loading="lazy">
           <h3>Quilted Bedcovers</h3>
           <p>Quilted bedcovers with a floral stripe.</p>
           <span class="product-tag">Quilted bedcovers</span>
-        </div>
+        </a>
 
       </div>
     </div>

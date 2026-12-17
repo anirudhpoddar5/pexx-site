@@ -66,7 +66,8 @@
 
     .products-section { background: var(--bg-main); }
     .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 3rem; }
-    .product-card { display: flex; flex-direction: column; height: 100%; }
+    .product-card { display: flex; flex-direction: column; height: 100%; text-decoration: none; color: inherit; cursor: pointer; }
+    .product-card:focus-visible { outline: 2px solid var(--accent-secondary); outline-offset: 4px; }
     .product-card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; margin-bottom: 1rem; transition: opacity var(--transition); }
     .product-card:hover img { opacity: 0.85; }
     .product-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; font-weight: 500; margin-bottom: 0.25rem; }
@@ -80,6 +81,14 @@
     .spec-table td { padding: 0.75rem 1rem; border-bottom: 1px solid var(--border-soft); color: var(--text-muted); background: var(--bg-alt); }
     .spec-table td:first-child { width: 30%; color: var(--accent-primary); font-weight: 500; }
     .spec-table tr:last-child td { border-bottom: none; }
+
+    /* FAQ */
+    .faq-section { background: var(--bg-alt); border-top: 1px solid var(--border-soft); }
+    .faq-list { max-width: 820px; margin-top: 2rem; }
+    .faq-item { border-top: 1px solid var(--border-soft); padding: 1.4rem 0; }
+    .faq-item:last-child { border-bottom: 1px solid var(--border-soft); }
+    .faq-item h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--accent-primary); margin-bottom: 0.4rem; }
+    .faq-item p { color: var(--text-muted); font-size: 0.95rem; }
 
     .cta-section { background: linear-gradient(135deg, #2B221C 0%, #433328 100%); }
     .cta-inner { max-width: 1200px; margin: 0 auto; padding: 5rem 4rem; display: flex; justify-content: space-between; align-items: center; gap: 2rem; }
@@ -173,6 +182,52 @@
           "item": "https://www.poddarexp.com/wear.html"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.poddarexp.com/wear.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What clothing do you make?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We make PJ sets, kaftans, kimonos, dresses, lounge shirts, and covers and wraps in hand block printed cotton. Cutting, stitching and finishing happen in our own units in Jaipur. Tell us which pieces you have in mind and we reply with prices on the products you name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you print my own design on garments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Send us your idea in any form and we carve new blocks by hand for it. We print a sample in our own units in Jaipur, you approve it, and we match the full order to that sample. Blocks you pay for stay exclusive to your brand, and we store them for your reorders. Block carving is billed at actual cost and quoted before we carve."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the minimum order, and how long does it take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typically around 50 pieces per print or style, and flexible on a first order. The exact minimum varies by product and print, so tell us what you have in mind and we reply plainly. Sampling typically takes around 2 weeks, and bulk production typically 45 to 60 days after sample approval. Design development and new block-carving time are not included in these timelines, and final timelines depend on print complexity, product type and quantity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What fabrics and dyes do you use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We print on a wide variety of print-friendly fabrics, such as cotton voile, cambric, poplin, muslin and linen, in different widths. We do not publish a fixed width, weight or shrinkage figure, since it depends on the fabric you choose. Tell us the garment and the feel you want, and we suggest a base fabric before the sample is printed. We use azo-free dyes, and we can arrange third-party testing at reputed independent labs on buyer request. We do not hold standing certificates for our fabrics or dyes and we do not claim any."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you make garments under my own label?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can add your branding to the product, including woven labels, care labels, hangtags, embroidery and packaging. Tell us what you make and which products you have in mind, and we reply with prices on the products you name."
+          }
+        }
+      ]
     }
   ]
 }
@@ -232,7 +287,7 @@
     <img src="wear-hero-collage.jpeg" alt="Editorial collage of hand block printed cotton dresses, co-ords, kurtas, and shirts on models" fetchpriority="high">
     <div class="page-hero-overlay">
       <h1>Block printed clothing: kaftans, dresses and pyjama sets</h1>
-      <p>Hand block printed cotton garments cut for softness, movement, and a quieter kind of elegance.</p>
+      <p>Kaftans, dresses and pyjama sets, hand block printed and stitched in our own units in Jaipur.</p>
     </div>
   </section>
 
@@ -242,8 +297,8 @@
         <div>
           <h2 id="intro-heading">Softness as Craft</h2>
           <div class="section-accent" aria-hidden="true"></div>
-          <p class="editorial">The Wear range brings hand block printing into an easy wardrobe of dresses, PJ sets, kaftans, kimonos, shirts, and wraps. Across the collection, the mood is fluid, breathable, and quietly expressive, with silhouettes that move naturally between home, travel, and everyday dressing.</p>
-          <p class="editorial" style="margin-top:1rem;">Natural cotton, softened finishes, and restrained colour stories keep each piece relaxed on the body, while ethical stitching and small-batch print work preserve the intimacy of handmade fabric.</p>
+          <p class="editorial">The Wear range brings hand block printing into an easy wardrobe of dresses, PJ sets, kaftans, kimonos, shirts, and wraps. Across the collection, the mood is fluid and quietly expressive, with silhouettes that move naturally between home, travel, and everyday dressing.</p>
+          <p class="editorial" style="margin-top:1rem;">Cotton and restrained colour stories keep each piece relaxed on the body. Cutting, stitching and finishing happen in our own units in Jaipur.</p>
         </div>
         <img class="intro-img" src="wear-intro-collage.jpeg" alt="Editorial collage of dresses and loungewear in coordinated hand block prints" loading="lazy">
       </div>
@@ -256,47 +311,47 @@
       <div class="section-accent" aria-hidden="true"></div>
       <div class="product-grid">
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=wear&amp;item=pj-sets" aria-label="Ask about PJ Sets">
           <img src="wear-pj-sets.jpeg" alt="Hand block printed cotton PJ set on a model in a yellow floral print" loading="lazy">
           <h3>PJ Sets</h3>
           <p>Relaxed cotton sleep and lounge sets with easy proportions, soft tailoring, and all-over block prints that feel cheerful yet refined.</p>
           <span class="product-tag">Soft lounge dressing</span>
-        </div>
+        </a>
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=wear&amp;item=kaftans" aria-label="Ask about Kaftans">
           <img src="wear-kaftans.jpeg" alt="Hand block printed cotton kaftan on a model in a soft blue paisley print" loading="lazy">
           <h3>Kaftans</h3>
           <p>Fluid kaftans with airy volume, soft gathers, and a relaxed drape that brings comfort and quiet presence to the silhouette.</p>
           <span class="product-tag">Airy drape and movement</span>
-        </div>
+        </a>
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=wear&amp;item=kimonos" aria-label="Ask about Kimonos">
           <img src="wear-kimonos.jpeg" alt="Hand block printed cotton kimono wrap in blush pink worn over a neutral dress" loading="lazy">
           <h3>Kimonos</h3>
-          <p>Light cotton kimono layers with border detail and soft wrap construction, styled to move easily between lounge and occasion wear.</p>
+          <p>Cotton kimono layers with border detail and soft wrap construction, styled to move easily between lounge and occasion wear.</p>
           <span class="product-tag">Layered soft structure</span>
-        </div>
+        </a>
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=wear&amp;item=dresses" aria-label="Ask about Dresses">
           <img src="wear-dresses.jpeg" alt="Hand block printed cotton dresses on models in flowing and tailored silhouettes" loading="lazy">
           <h3>Dresses</h3>
           <p>Easy cotton dresses with soft structure, graceful drape, and hand block printed colour stories designed for comfort and everyday elegance.</p>
           <span class="product-tag">Soft cotton silhouettes</span>
-        </div>
+        </a>
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=wear&amp;item=lounge-shirts" aria-label="Ask about Lounge Shirts">
           <img src="wear-lounge-shirts.jpeg" alt="Hand block printed cotton lounge shirt on a model in a soft botanical print" loading="lazy">
           <h3>Lounge Shirts</h3>
           <p>Relaxed shirts with an easy fit, softened cotton handfeel, and understated prints that sit naturally within an everyday wardrobe.</p>
           <span class="product-tag">Easy everyday layers</span>
-        </div>
+        </a>
 
-        <div class="product-card">
+        <a class="product-card" href="/contact.html?interest=wear&amp;item=covers-wraps" aria-label="Ask about Covers &amp; Wraps">
           <img src="wear-covers-and-wraps.jpeg" alt="Hand block printed cotton wrap draped over a neutral outfit on a model" loading="lazy">
           <h3>Covers &amp; Wraps</h3>
-          <p>Soft printed wraps that add warmth, colour, and handcrafted detail through generous scale, lightness, and easy drape.</p>
+          <p>Soft printed wraps that add warmth, colour, and handcrafted detail through generous scale and easy drape.</p>
           <span class="product-tag">Gentle statement layers</span>
-        </div>
+        </a>
 
       </div>
     </div>
@@ -314,7 +369,7 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td>Fabric</td><td>Natural cotton selected for softness, breathability, and a fluid handfeel across dresses, lounge sets, and wraps.</td></tr>
+          <tr><td>Fabric</td><td>Cotton with a soft handfeel across dresses, lounge sets and wraps. We print on a wide variety of print-friendly fabrics, such as cotton voile, cambric, poplin, muslin and linen.</td></tr>
           <tr><td>Silhouettes</td><td>From flowing dresses and kaftans to structured shirts and relaxed PJ sets, each shape is designed for movement and ease.</td></tr>
           <tr><td>Print process</td><td>Hand block printing with carved wooden blocks, allowing each garment to carry visible rhythm, depth, and crafted detail.</td></tr>
           <tr><td>Dyes &amp; colour</td><td>Azo-free dyes and calm yet expressive palettes that feel soft on the eye while staying true to the printed motif.</td></tr>
@@ -322,6 +377,39 @@
           <tr><td>Production</td><td>Cutting, stitching and finishing in our own units in Jaipur.</td></tr>
         </tbody>
       </table>
+    </div>
+  </section>
+
+  <section class="faq-section" aria-labelledby="faq-heading">
+    <div class="container">
+      <h2 id="faq-heading">Questions buyers ask</h2>
+      <div class="section-accent" aria-hidden="true"></div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>What clothing do you make?</h3>
+          <p>We make PJ sets, kaftans, kimonos, dresses, lounge shirts, and covers and wraps in hand block printed cotton. Cutting, stitching and finishing happen in our own units in Jaipur. Tell us which pieces you have in mind and we reply with prices on the products you name.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Can you print my own design on garments?</h3>
+          <p>Yes. Send us your idea in any form and we carve new blocks by hand for it. We print a sample in our own units in Jaipur, you approve it, and we match the full order to that sample. Blocks you pay for stay exclusive to your brand, and we store them for your reorders. Block carving is billed at actual cost and quoted before we carve.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>What is the minimum order, and how long does it take?</h3>
+          <p>Typically around 50 pieces per print or style, and flexible on a first order. The exact minimum varies by product and print, so tell us what you have in mind and we reply plainly. Sampling typically takes around 2 weeks, and bulk production typically 45 to 60 days after sample approval. Design development and new block-carving time are not included in these timelines, and final timelines depend on print complexity, product type and quantity.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>What fabrics and dyes do you use?</h3>
+          <p>We print on a wide variety of print-friendly fabrics, such as cotton voile, cambric, poplin, muslin and linen, in different widths. We do not publish a fixed width, weight or shrinkage figure, since it depends on the fabric you choose. Tell us the garment and the feel you want, and we suggest a base fabric before the sample is printed. We use azo-free dyes, and we can arrange third-party testing at reputed independent labs on buyer request. We do not hold standing certificates for our fabrics or dyes and we do not claim any.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Can you make garments under my own label?</h3>
+          <p>Yes. We can add your branding to the product, including woven labels, care labels, hangtags, embroidery and packaging. Tell us what you make and which products you have in mind, and we reply with prices on the products you name.</p>
+        </div>
+      </div>
     </div>
   </section>
 
