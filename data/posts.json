@@ -487,29 +487,29 @@
   {
     "id": "why-aw-2026-table-linen-is-moving-from-matching-sets-to-layered-tables",
     "slug": "why-aw-2026-table-linen-is-moving-from-matching-sets-to-layered-tables",
-    "title": "Why AW 2026/27 Table Linen Is Moving From Matching Sets to Layered Tables",
-    "seoTitle": "AW 2026/27 Table Linen Trends: Layered Tables Over Matching Sets | PEXX Journal",
+    "title": "Layered Table Linen for AW 2026/27: One Print in Three Colourways",
+    "seoTitle": "Layered Table Linen for AW 2026/27: One Print, Three Colourways | PEXX Journal",
     "date": "2026-07-09",
     "readTime": "7 min read",
-    "excerpt": "The new table does not look perfectly coordinated. It looks collected: one floral language, three colourways, and enough contrast to make every place setting feel intentional.",
-    "metaDescription": "Why AW 2026/27 table linen is moving from matching sets to layered tables, with floral block print tablecloths, placemats, napkins, and warm seasonal colour.",
+    "excerpt": "A layered table brings one floral language in three colourways to the tablecloth, placemat and napkin, with enough contrast for each place setting to read clearly.",
+    "metaDescription": "A layered table pairs related floral block print tablecloths, placemats and napkins in the Tableaux palette: one print in three colourways for AW 2026/27.",
     "image": "/assets/blog/tableaux-aw26-table-linen/aw26-table-linen-three-colourways-original.jpg",
     "imageAlt": "Floral block print tablecloth, placemats and napkins in three colourways on an outdoor dining table",
     "file": "/posts/why-aw-2026-table-linen-is-moving-from-matching-sets-to-layered-tables.html",
     "category": "Craft",
-    "keywords": "AW 2026 2027 table linen trends layered table matching sets floral tablecloth hand block printed placemats napkins Jaipur block print table linen holiday table setting home textile palette",
+    "keywords": "AW 2026 2027 table linen layered table matching sets floral tablecloth hand block printed placemats napkins Jaipur block print table linen holiday table setting home textile palette Tableaux",
     "faq": [
       {
         "question": "Should table linen match?",
-        "answer": "Table linen does not need to match exactly. A more current approach is to coordinate pieces through palette, motif, and border language while varying the scale or colourway across tablecloths, placemats, runners, and napkins."
+        "answer": "Table linen does not need to match exactly. A layered approach coordinates pieces through palette, motif and border language while varying the scale or colourway across tablecloths, placemats, runners and napkins."
       },
       {
-        "question": "Are placemats still in style?",
-        "answer": "Yes. Placemats are becoming more important because they offer a flexible way to bring pattern to the table without committing to a full tablecloth. They also frame each place setting and work well for everyday dining."
+        "question": "Why use placemats in a layered table?",
+        "answer": "Placemats offer a flexible way to bring pattern to the table without committing to a full tablecloth. They frame each place setting and suit everyday dining."
       },
       {
         "question": "What colours work for AW 2026/27 table linen?",
-        "answer": "Warm neutrals, olive greens, muted reds, dry golds, and softened blue-greens are especially useful for AW 2026/27 table linen because they feel seasonal without being overly festive."
+        "answer": "Warm neutrals, olive greens, muted reds, dry golds and softened blue-greens give a seasonal look without being overly festive. The Tableaux palette uses Parchment, Dry Olive, Ginger, Mahogany, Sea Green and Dry Gold."
       },
       {
         "question": "How do you style patterned table linen without making it look busy?",
@@ -692,12 +692,36 @@
     "id": "craftsmanship-at-scale",
     "title": "Keeping Craft Intact at Production Scale",
     "date": "2026-02-20",
-    "excerpt": "The systems, quality checks, and human judgement that help handcrafted textiles stay consistent for global buyers.",
+    "excerpt": "How a hand block print order is kept consistent at volume: an approved sample, a full order matched to it, and our own units in Jaipur.",
     "image": "/development-blocks.jpeg",
     "imageAlt": "Hand-carved printing blocks arranged in a studio display",
     "file": "/posts/craftsmanship-at-scale.html",
     "category": "Craft",
     "keywords": "quality control production exports handcrafted scale process",
-    "slug": "craftsmanship-at-scale"
+    "slug": "craftsmanship-at-scale",
+    "metaDescription": "How a hand block print order is kept consistent at volume: an approved sample, a full order matched to it, and our own units in Jaipur.",
+    "readTime": "4 min read",
+    "faq": [
+      {
+        "question": "How do you keep a hand block print order consistent?",
+        "answer": "You approve a sample and the full order is matched to it. Printing, stitching and finishing happen in our own units in Jaipur, so you deal with one maker from sample to finished piece."
+      },
+      {
+        "question": "Will every piece look exactly the same?",
+        "answer": "Every impression is pressed by hand, so small natural differences from piece to piece are part of hand block printing. We agree with you in the sample which differences are acceptable and which are defects."
+      },
+      {
+        "question": "What is your minimum order?",
+        "answer": "Typically around 50 pieces per print or style, and we stay flexible on a first order. The exact minimum varies by product and print."
+      },
+      {
+        "question": "Can colour fastness be tested?",
+        "answer": "Colour fastness in washing is something we protect. On buyer request we can arrange third-party testing at reputed independent labs, such as SGS, Intertek or TUV. We do not claim a standing certificate."
+      },
+      {
+        "question": "How long does a full order take?",
+        "answer": "Sampling typically takes around 2 weeks, and bulk production typically takes 45 to 60 days after sample approval. Design development and new block carving are not included, and final timelines depend on print complexity, product type and quantity."
+      }
+    ]
   }
 ]
